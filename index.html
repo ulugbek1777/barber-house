@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barber House | Erkaklar sartaroshxonasi</title>
+    <meta
+      name="description"
+      content="Barber House: soch olish, soqol va styling xizmatlari. Oldindan yoziling."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-dark text-light font-body">
+    <!-- Header -->
+    <header
+      class="sticky top-0 z-50 border-b border-white/10 bg-dark/90 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4"
+      >
+        <a
+          href="index.html"
+          class="font-heading text-2xl font-bold tracking-widest text-gold"
+          >BARBER HOUSE</a
+        >
+
+        <nav class="hidden gap-8 md:flex">
+          <a href="index.html#xizmatlar" class="hover:text-gold">Xizmatlar</a>
+          <a href="index.html#narxlar" class="hover:text-gold">Narxlar</a>
+          <a href="index.html#ustalar" class="hover:text-gold">Ustalar</a>
+          <a href="contact.html" class="hover:text-gold">Aloqa</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="contact.html"
+            class="rounded bg-gold px-5 py-2 font-semibold text-dark hover:opacity-90"
+            >Yozilish</a
+          >
+          <button
+            id="menu-btn"
+            type="button"
+            aria-label="Menyuni ochish"
+            aria-expanded="false"
+            class="cursor-pointer rounded border border-white/20 p-2 md:hidden"
+          >
+            <!-- Burger -->
+            <svg
+              id="menu-open"
+              class="h-6 w-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <!-- X -->
+            <svg
+              id="menu-close"
+              class="hidden h-6 w-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Telefon menyusi -->
+      <nav
+        id="mobile-menu"
+        class="hidden border-t border-white/10 bg-dark md:hidden"
+      >
+        <div class="mx-auto flex max-w-6xl flex-col px-4 py-2">
+          <a
+            href="index.html#xizmatlar"
+            class="border-b border-white/10 py-3 hover:text-gold"
+            >Xizmatlar</a
+          >
+          <a
+            href="index.html#narxlar"
+            class="border-b border-white/10 py-3 hover:text-gold"
+            >Narxlar</a
+          >
+          <a
+            href="index.html#ustalar"
+            class="border-b border-white/10 py-3 hover:text-gold"
+            >Ustalar</a
+          >
+          <a href="contact.html" class="py-3 hover:text-gold">Aloqa</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-[url('../img/hero.avif')] bg-cover bg-center">
+      <div class="bg-black/65 px-4 py-24 md:py-40">
+        <div class="mx-auto max-w-6xl">
+          <h1 class="font-heading text-4xl font-bold uppercase md:text-6xl">
+            Siz uchun <span class="text-gold">mukammal</span> soch turmagi
+          </h1>
+          <p class="mt-4 max-w-xl text-muted">
+            Tajribali ustalar, qulay muhit va sifatli xizmat. Oldindan yoziling,
+            navbatda o'tirmang.
+          </p>
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+            <a href="contact.html">
+              <button class="rounded border border-gold px-8 py-3 text-center text-gold hover:bg-gold hover:text-dark cursor-pointer transition-all duration-300">Yozilish</button>
+</a
+            >
+            <a href="#narxlar">
+              <button
+              class="rounded border border-gold px-8 py-3 text-center text-gold hover:bg-gold hover:text-dark cursor-pointer transition-all duration-300"
+            >
+              Narxlarni ko'rish
+            </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Xizmatlar -->
+    <section
+      id="xizmatlar"
+      class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 md:py-24"
+    >
+      <h2 class="font-heading text-3xl font-bold uppercase md:text-4xl">
+        Bizning <span class="text-gold">xizmatlar</span>
+      </h2>
+      <p class="mt-3 max-w-xl text-muted">
+        Har bir mijozga alohida e'tibor va sifatli natija.
+      </p>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div class="text-3xl">✂️</div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Soch olish</h3>
+          <p class="mt-2 text-sm text-muted">
+            Erkaklar va bolalar uchun zamonaviy va klassik turmaklar.
+          </p>
+        </div>
+
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div class="text-3xl">🧔</div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Soqol va mo'ylov</h3>
+          <p class="mt-2 text-sm text-muted">
+            Shakl berish, tekislash va parvarish.
+          </p>
+        </div>
+
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div class="text-3xl">💈</div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Styling</h3>
+          <p class="mt-2 text-sm text-muted">
+            Soch turmagi va fiksatsiya, tadbirlar uchun ham.
+          </p>
+        </div>
+
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div class="text-3xl">🪒</div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Klassik qirish</h3>
+          <p class="mt-2 text-sm text-muted">
+            Issiq sochiq bilan an'anaviy qirish.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Narxlar -->
+    <section id="narxlar" class="scroll-mt-20 bg-card">
+      <div class="mx-auto max-w-3xl px-4 py-16 md:py-24">
+        <h2 class="font-heading text-3xl font-bold uppercase md:text-4xl">
+          Narxlar <span class="text-gold">ro'yxati</span>
+        </h2>
+
+        <ul class="mt-10 divide-y divide-white/10">
+          <li class="flex items-center justify-between py-4">
+            <span class="text-lg">Soch olish</span>
+            <span class="font-heading text-xl text-gold">50 000 so'm</span>
+          </li>
+          <li class="flex items-center justify-between py-4">
+            <span class="text-lg">Soqol</span>
+            <span class="font-heading text-xl text-gold">30 000 so'm</span>
+          </li>
+          <li class="flex items-center justify-between py-4">
+            <span class="text-lg">Soch + soqol</span>
+            <span class="font-heading text-xl text-gold">70 000 so'm</span>
+          </li>
+          <li class="flex items-center justify-between py-4">
+            <span class="text-lg">Bolalar sochi</span>
+            <span class="font-heading text-xl text-gold">35 000 so'm</span>
+          </li>
+          <li class="flex items-center justify-between py-4">
+            <span class="text-lg">Klassik qirish</span>
+            <span class="font-heading text-xl text-gold">40 000 so'm</span>
+          </li>
+        </ul>
+
+        <a
+          href="contact.html"
+          class="mt-10 inline-block rounded bg-gold px-8 py-3 font-semibold text-dark hover:opacity-90"
+        >
+          Yozilish
+        </a>
+      </div>
+    </section>
+
+    <!-- Ustalar -->
+    <section
+      id="ustalar"
+      class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 md:py-24"
+    >
+      <h2 class="font-heading text-3xl font-bold uppercase md:text-4xl">
+        Bizning <span class="text-gold">ustalar</span>
+      </h2>
+      <p class="mt-3 max-w-xl text-muted">
+        Tajribali va o'z ishining mohir ustalari.
+      </p>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 text-center transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div
+            class="mx-auto flex h-24 w-24 items-center justify-center rounded-full border-2 border-gold font-heading text-3xl text-gold"
+          >
+            A
+          </div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Aziz</h3>
+          <p class="text-sm text-gold">Bosh usta</p>
+          <p class="mt-2 text-sm text-muted">8 yillik tajriba</p>
+        </div>
+
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 text-center transition hover:-translate-y-1 hover:border-gold"
+        >
+          <div
+            class="mx-auto flex h-24 w-24 items-center justify-center rounded-full border-2 border-gold font-heading text-3xl text-gold"
+          >
+            J
+          </div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Jasur</h3>
+          <p class="text-sm text-gold">Soqol ustasi</p>
+          <p class="mt-2 text-sm text-muted">5 yillik tajriba</p>
+        </div>
+
+        <div
+          class="cursor-pointer rounded-lg border border-white/10 bg-card p-6 text-center transition hover:-translate-y-1 hover:border-gold sm:col-span-2 lg:col-span-1"
+        >
+          <div
+            class="mx-auto flex h-24 w-24 items-center justify-center rounded-full border-2 border-gold font-heading text-3xl text-gold"
+          >
+            S
+          </div>
+          <h3 class="mt-4 font-heading text-xl uppercase">Sardor</h3>
+          <p class="text-sm text-gold">Styling ustasi</p>
+          <p class="mt-2 text-sm text-muted">4 yillik tajriba</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sharhlar -->
+    <section id="sharhlar" class="scroll-mt-20 bg-card">
+      <div class="mx-auto max-w-6xl px-4 py-16 md:py-24">
+        <h2 class="font-heading text-3xl font-bold uppercase md:text-4xl">
+          Mijozlar <span class="text-gold">sharhlari</span>
+        </h2>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <figure class="rounded-lg border border-white/10 bg-dark p-6">
+            <div class="text-gold">★★★★★</div>
+            <blockquote class="mt-3 text-muted">
+              Juda yaxshi usta, har safar shu yerga kelaman. Navbat ham
+              kutdirmaydi.
+            </blockquote>
+            <figcaption class="mt-4 font-heading uppercase">Bobur</figcaption>
+          </figure>
+
+          <figure class="rounded-lg border border-white/10 bg-dark p-6">
+            <div class="text-gold">★★★★★</div>
+            <blockquote class="mt-3 text-muted">
+              Soqolga shunday chiroyli shakl berishdiki, hammaga tavsiya
+              qilaman.
+            </blockquote>
+            <figcaption class="mt-4 font-heading uppercase">Sherzod</figcaption>
+          </figure>
+
+          <figure class="rounded-lg border border-white/10 bg-dark p-6">
+            <div class="text-gold">★★★★★</div>
+            <blockquote class="mt-3 text-muted">
+              Bolamni olib keldim, sabr bilan juda yaxshi qirqishdi. Rahmat!
+            </blockquote>
+            <figcaption class="mt-4 font-heading uppercase">Dilshod</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-dark">
+      <div class="mx-auto max-w-6xl px-4 py-12">
+        <div class="grid gap-10 md:grid-cols-3">
+          <div>
+            <a
+              href="index.html"
+              class="font-heading text-2xl font-bold tracking-widest text-gold"
+              >BARBER HOUSE</a
+            >
+            <p class="mt-4 max-w-xs text-sm text-muted">
+              Tajribali ustalar, qulay muhit va sifatli xizmat. Oldindan
+              yoziling, navbatda o'tirmang.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-heading text-lg uppercase">Sahifalar</h3>
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+              <li>
+                <a href="index.html#xizmatlar" class="hover:text-gold"
+                  >Xizmatlar</a
+                >
+              </li>
+              <li>
+                <a href="index.html#narxlar" class="hover:text-gold">Narxlar</a>
+              </li>
+              <li>
+                <a href="index.html#ustalar" class="hover:text-gold">Ustalar</a>
+              </li>
+              <li><a href="contact.html" class="hover:text-gold">Aloqa</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-heading text-lg uppercase">Aloqa</h3>
+            <ul class="mt-4 space-y-2 text-sm text-muted">
+              <li>
+                <a href="tel:+998901234567" class="hover:text-gold"
+                  >+998 90 123 45 67</a
+                >
+              </li>
+              <li>Toshkent, namuna ko'chasi, 1-uy</li>
+              <li>Har kuni 09:00 - 21:00</li>
+            </ul>
+            <div class="mt-4 flex gap-4 text-sm">
+              <a
+                href="https://t.me/username"
+                target="_blank"
+                rel="noopener"
+                class="text-gold hover:opacity-80"
+                >Telegram</a
+              >
+              <a
+                href="https://instagram.com/username"
+                target="_blank"
+                rel="noopener"
+                class="text-gold hover:opacity-80"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 border-t border-white/10 pt-6 text-center text-sm text-muted"
+        >
+          © 2026 Barber House. Barcha huquqlar himoyalangan.
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
